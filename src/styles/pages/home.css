@@ -1,0 +1,38 @@
+/* Home Page Styles */
+.features-section {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+}
+
+.feature-card {
+  height: 100%;
+  border-radius: 1rem;
+}
+
+.cta-section {
+  background: linear-gradient(135deg, #198754 0%, #157347 100%);
+  padding: 4rem 2rem;
+  border-radius: 1rem;
+  margin: 0 1rem;
+}
+
+.cta-section h2 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.cta-section p {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    margin: 0;
+    border-radius: 0;
+  }
+  
+  .cta-section h2 {
+    font-size: 1.5rem;
+  }
+}

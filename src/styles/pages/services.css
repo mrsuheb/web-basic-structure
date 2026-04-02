@@ -1,0 +1,52 @@
+/* Services Page Styles */
+.services-hero {
+  background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+}
+
+.services-grid {
+  padding: 4rem 0;
+}
+
+.pricing-section {
+  padding: 4rem 0;
+}
+
+.pricing-card {
+  background: #fff;
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+  border: 2px solid #e9ecef;
+}
+
+.pricing-card.featured {
+  border-color: var(--primary-color);
+  background: linear-gradient(135deg, #f0f6ff 0%, #fff 100%);
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(13, 110, 253, 0.2);
+}
+
+.pricing-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 10px 30px rgba(13, 110, 253, 0.1);
+}
+
+.price {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin: 1.5rem 0;
+}
+
+.pricing-card.featured .price {
+  color: #0b5ed7;
+}
+
+.pricing-card ul li {
+  color: var(--secondary-color);
+  padding: 0.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .pricing-card.featured {
+    transform: scale(1);
+  }
+}

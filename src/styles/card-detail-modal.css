@@ -1,0 +1,48 @@
+/* Card Detail Modal Styles */
+.modal-header-custom {
+  background: linear-gradient(135deg, #FF8039 0%, #FF7725 100%);
+  color: white;
+  border: none;
+  padding: 1.5rem;
+}
+
+.modal-header-custom .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+.modal-body-custom {
+  padding: 2rem;
+  background-color: #f8f9fa;
+}
+
+.modal-image {
+  max-height: 400px;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.modal-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.modal-footer-custom {
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  padding: 1.5rem;
+}
+
+.btn-close-modal {
+  background-color: #FF8039;
+  border: none;
+  color: white;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+}
+
+.btn-close-modal:hover {
+  background-color: #e67020;
+  color: white;
+}

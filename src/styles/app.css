@@ -1,0 +1,82 @@
+/* App Container Styles */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+}
+
+.flex-grow-1 {
+  flex-grow: 1;
+}
+
+/* Page Transitions */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main {
+  animation: pageEnter 0.3s ease-out;
+}
+
+/* Section Styles */
+section {
+  width: 100%;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--secondary-color);
+}
+
+/* Background Styles */
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+.cta-section {
+  background: linear-gradient(135deg, #198754 0%, #157347 100%);
+  transition: all 0.3s ease;
+}
+
+.cta-section:hover {
+  box-shadow: 0 10px 30px rgba(25, 135, 84, 0.3);
+}
+
+/* Features Section */
+.features-section {
+  background: #fff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.75rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1rem;
+  }
+}
